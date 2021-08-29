@@ -1,0 +1,2 @@
+## How to change the Favicon
+To change the favicon, you have to navigate to the `/public` folder and replace the `favicon.ico` file. After replacing the favicon the frontend must be compiled again. After that the favicon should be changed as desired.
